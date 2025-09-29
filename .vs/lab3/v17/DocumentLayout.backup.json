@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tea\\Desktop\\Study\\lab3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D443D03F-514C-4399-A980-113564636AA5}|lab3\\lab3.csproj|c:\\users\\tea\\desktop\\study\\lab3\\lab3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D443D03F-514C-4399-A980-113564636AA5}|lab3\\lab3.csproj|solutionrelative:lab3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D443D03F-514C-4399-A980-113564636AA5}|lab3\\lab3.csproj|c:\\users\\tea\\desktop\\study\\lab3\\lab3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D443D03F-514C-4399-A980-113564636AA5}|lab3\\lab3.csproj|solutionrelative:lab3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\tea\\Desktop\\Study\\lab3\\lab3\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "lab3\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\tea\\Desktop\\Study\\lab3\\lab3\\MainWindow.xaml",
+              "RelativeToolTip": "lab3\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-10T01:53:18.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tea\\Desktop\\Study\\lab3\\lab3\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "lab3\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\tea\\Desktop\\Study\\lab3\\lab3\\MainWindow.xaml.cs",
+              "RelativeToolTip": "lab3\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T01:53:17.77Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
